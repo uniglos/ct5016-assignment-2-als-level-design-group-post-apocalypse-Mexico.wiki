@@ -1,1 +1,3 @@
 The first action adventure game that was played for research was 'Elden Ring''FromSoftware(2022)_Elden Ring_[Video game]. Bandai Namco Entertainment.'
+
+Upon Playing 'Elden Ring'(FromSoftware,2022) The usage of foreshadowing and Environmental storytelling became very apparent. In most areas and locations available during gameplay future areas for progression are clearly shown. A key example of this would be at the start of the game at the 'first step' location, at this point one of the main 'legacy dungeons' 'Stormveil Castle' is shown, this is used to suggest the direction that the player should head in, This is also useful in a gameplay situation as the player does not have access to the section of the map which displays locations and pathways.
