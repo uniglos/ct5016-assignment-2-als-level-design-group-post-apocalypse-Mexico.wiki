@@ -1,0 +1,1 @@
+The first action adventure game that was played for research was 'Elden Ring''FromSoftware(2022)_Elden Ring_[Video game]. Bandai Namco Entertainment.'
