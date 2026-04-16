@@ -9,3 +9,5 @@ This can also be said for the final area of the game the 'Erdtree' Due to it bei
 Foreshadowing is also used in order to tease future areas and enemies, In the first area 'Limgrave' there are 'ruins' scattered across the landscape, upon further progression it is shown to be pieces of a future area that have fallen to the ground. This is also true for enemy spawns as well, in one of the first 'minor dungeons' the player will encounter a boss called 'The Beastman of Farum Azula' this enemy is also encountered in the previously mentioned area, this is also a form of foreshadowing and environmental storytelling as it gives insight into the story of the world.
 
 The Second action adventure game that was played for research was 'Lego Star Wars The Complete Saga' Traveller's Tales(2007)_Lego Star Wars The Complete Saga_[Video Game]. LucasArts
+
+The main aspects of 'Lego Star Wars The Complete Saga' or 'tcs' that was researched was the puzzle design. Most if not all of the Lego games produced by Traveller's Tales feature heavy usage of unique puzzles and problems to solve.
