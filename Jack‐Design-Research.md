@@ -13,3 +13,5 @@ The Second action adventure game that was played for research was the collection
 The main aspects of the collection of games that was researched was the puzzle design. Most if not all of the Lego games produced by Traveller's Tales feature heavy usage of unique puzzles and problems to solve throughout their levels.
 
 The Lego games feature a wide variety of separate and differing Puzzles in each of their titles, while functioning in different ways the puzzles all typically allow for access to either a specific item or area which can allow for the player to progress, either with level progression or collectable progression.
+
+Many of the puzzles included are simple box push puzzles, pressure plates and levers which typically when completed activate an event like a door opening or an area becoming unblocked. While these examples are rather simple they can be implemented in unique and challenging ways
