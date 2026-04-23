@@ -14,4 +14,5 @@ The main aspects of the collection of games that was researched was the puzzle d
 
 The Lego games feature a wide variety of separate and differing Puzzles in each of their titles, while functioning in different ways the puzzles all typically allow for access to either a specific item or area which can allow for the player to progress, either with level progression or collectable progression.
 
-Many of the puzzles included are simple box push puzzles, pressure plates and levers which typically when completed activate an event like a door opening or an area becoming unblocked. While these examples are rather simple they can be implemented in unique and challenging ways
+Many of the puzzles included are simple box push puzzles, pressure plates and levers which typically when completed activate an event like a door opening or an area becoming unblocked. While these examples are rather simple they can be implemented in unique and challenging ways.
+A key example of this would be from the Level 'negotiations' (episode 1 level 1) from 'Lego Star Wars The Complete Saga' Traveller's Tales(2007)_Lego Star Wars The Complete Saga_[Video Game]. This Level contains a wide variety of the puzzles available in the game
